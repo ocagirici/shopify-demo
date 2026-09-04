@@ -12,7 +12,7 @@ hosted mock Storefront API.
 
 - Next.js (App Router) + TypeScript
 - Tailwind CSS
-- Anthropic Messages API with tool use (model `claude-sonnet-4-6`)
+- Anthropic Messages API with tool use (model `claude-haiku-4-5`)
 - Data from [mock.shop](https://mock.shop/api), Shopify's hosted mock Storefront
   API (no auth, realistic product data)
 
